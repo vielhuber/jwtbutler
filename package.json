@@ -34,7 +34,7 @@
         "exit": "^0.1.2",
         "from-env": "^1.1.4",
         "highlight.js": "^11.12.0",
-        "hlp": "^3.9.6",
+        "hlp": "^4.0.0",
         "ismobilejs": "^1.1.1",
         "jest": "30.5.2",
         "jest-cli": "30.5.2",
@@ -67,7 +67,7 @@
         "uuid": "^11.1.1"
     },
     "name": "jwtbutler",
-    "version": "2.2.5",
+    "version": "2.2.6",
     "description": "",
     "main": "_js/_build/script.js",
     "files": [
